@@ -1,0 +1,21 @@
+<!-- Add this to your chat page temporarily to debug -->
+<script>
+jQuery(document).ready(function($) {
+    console.log('=== SUPPORTIFY DEBUG ===');
+    console.log('supportifyPublic object:', supportifyPublic);
+    console.log('Supabase URL:', supportifyPublic.supabase.url);
+    console.log('Is Ready:', supportifyPublic.is_ready);
+    console.log('AJAX URL:', supportifyPublic.ajax_url);
+    console.log('Nonce:', supportifyPublic.nonce);
+    
+    // Check if send button exists
+    console.log('Send button exists:', $('#supportify-send-message').length);
+    console.log('Input exists:', $('#supportify-chat-message-input').length);
+    
+    // Monitor send button clicks
+    $('#supportify-send-message').on('click', function() {
+        console.log('=== SEND BUTTON CLICKED ===');
+        console.log('Input value:', $('#supportify-chat-message-input').val());
+    });
+});
+</script>
